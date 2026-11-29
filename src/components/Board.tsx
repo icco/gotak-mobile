@@ -268,8 +268,8 @@ export const Board: React.FC<Props> = ({ board, width, tilt, marks, onPress, onL
         tilt && { transform: [{ perspective: 900 }, { rotateX: '34deg' }, { scale: 0.94 }], elevation: 0, shadowOpacity: 0 },
       ]}
     >
-      {rows}
       {bridges}
+      {rows}
     </View>
   );
 };
