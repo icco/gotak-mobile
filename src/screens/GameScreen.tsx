@@ -208,6 +208,11 @@ export const GameScreen: React.FC<Props> = ({ navigation, route }) => {
       setSpread(started);
     } else {
       setInspect(square);
+      setBanner({
+        text: firstTurn
+          ? 'New stones only go on empty squares.'
+          : 'New stones only go on empty squares. To stack, tap one of your own pieces, then a highlighted neighbor.',
+      });
     }
   };
 
