@@ -266,7 +266,7 @@ Three equal tiles (Flat, Wall, Cap), each a 30px stone over a 13px/600 label, 72
 - **Stacks:** top stone at 60% of the tile; up to eight buried stones as thin bars in the owner's color in the lower left; a height badge top right when the stack has two or more.
 - **Hand:** an amber pill with the carried count floats at the top center of the square being dropped on.
 - **Roads:** connectors at 10% of tile width in the owner's stone color at 80% opacity join adjacent road stones; a winning road thickens to 14%, turns amber, and sweeps in square by square (280ms, 70ms stagger, exponential ease-out), instant under reduce motion.
-- **3D:** optional tilt (perspective 900, 34 degree X rotation, 94% scale) with the board shadow removed.
+- **3D:** optional tilt (perspective 900, 34 degree X rotation, 94% scale) with the board shadow removed. Stacks become piles: up to nine stones drawn one above the next, each raised 8% of the tile with its front face in the edge color, replacing the buried-stone bars.
 
 ## Do's and Don'ts
 
