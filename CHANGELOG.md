@@ -1,3 +1,17 @@
+# [1.3.0](https://github.com/icco/gotak-mobile/compare/v1.2.0...v1.3.0) (2026-11-29)
+
+
+### Bug Fixes
+
+* **ci:** build one arch per platform and drop the lint gate ([#102](https://github.com/icco/gotak-mobile/issues/102)) ([954abee](https://github.com/icco/gotak-mobile/commit/954abeea3d631b42e2e80bcdf75f7b580f25f61d))
+
+
+### Features
+
+* **analysis:** eval graph, move quality, threats, and heat map ([#100](https://github.com/icco/gotak-mobile/issues/100)) ([61797f5](https://github.com/icco/gotak-mobile/commit/61797f559db300ea6926ef09a88b42a01b418064))
+* **replay:** step through finished games ([#99](https://github.com/icco/gotak-mobile/issues/99)) ([9405e10](https://github.com/icco/gotak-mobile/commit/9405e103e9d73f90dae31912aeeadc4c4af85348))
+* **spectate:** watch live games over the spectate socket ([#98](https://github.com/icco/gotak-mobile/issues/98)) ([64735f4](https://github.com/icco/gotak-mobile/commit/64735f48155ca782f2bdc92000a12ec7e479f446)), closes [icco/gotak#227](https://github.com/icco/gotak/issues/227)
+
 # [1.2.0](https://github.com/icco/gotak-mobile/compare/v1.1.0...v1.2.0) (2026-11-28)
 
 
