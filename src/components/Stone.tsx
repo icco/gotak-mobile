@@ -8,9 +8,11 @@ interface Props {
   size: number;
   /** Side view draws flats as slabs, as in a stack seen from the edge. */
   side?: boolean;
+  /** Thickness of the visible front face, for stones piled on the tilted board. */
+  depth?: number;
 }
 
-export const Stone: React.FC<Props> = ({ player, type, size, side }) => {
+export const Stone: React.FC<Props> = ({ player, type, size, side, depth = 0 }) => {
   const base: ViewStyle = {
     backgroundColor: stoneFill(player),
     borderColor: stoneEdge(player),
@@ -30,11 +32,11 @@ export const Stone: React.FC<Props> = ({ player, type, size, side }) => {
   if (type === 'C') {
     const shape = side
       ? { width: size * 0.6, height: size * 0.8, borderTopLeftRadius: size * 0.3, borderTopRightRadius: size * 0.3, borderRadius: size * 0.08 }
-      : { width: size * 0.72, height: size * 0.72, borderRadius: size };
+      : { width: size * 0.72, height: size * 0.72 + depth, borderRadius: size, borderBottomWidth: base.borderWidth as number + depth };
     return <View style={[base, shape]} />;
   }
   const shape = side
     ? { width: size, height: size * 0.22, borderRadius: size * 0.08 }
-    : { width: size, height: size, borderRadius: size * 0.16 };
+    : { width: size, height: size + depth, borderRadius: size * 0.16, borderBottomWidth: base.borderWidth as number + depth };
   return <View style={[base, shape]} />;
 };

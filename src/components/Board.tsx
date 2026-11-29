@@ -33,6 +33,8 @@ interface Props {
 const GAP = 3;
 const PAD = 6;
 const UNDER_SHOWN = 8;
+const PILE_FACE = 0.6;
+const PILE_LIFT = 0.08;
 
 type Link = { dir: 'l' | 'r' | 'u' | 'd'; player: number; win: boolean };
 
@@ -52,17 +54,33 @@ const Settle: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   return <Animated.View style={{ opacity: v, transform: [{ scale }] }}>{children}</Animated.View>;
 };
 
+/** A stack drawn stone by stone, each one raised above the last, so its height reads on the tilted board. */
+const Pile: React.FC<{ stones: UIStone[]; tile: number }> = ({ stones, tile }) => {
+  const face = tile * PILE_FACE;
+  const lift = tile * PILE_LIFT;
+  return (
+    <View pointerEvents="none" style={{ width: face, height: face + lift }}>
+      {stones.slice(-(UNDER_SHOWN + 1)).map((s, i) => (
+        <View key={i} style={[styles.piled, { bottom: i * lift, height: face + lift }]}>
+          <Stone player={s.player} type={s.type} size={face} depth={lift} />
+        </View>
+      ))}
+    </View>
+  );
+};
+
 const Square: React.FC<{
   square: string;
   stones: UIStone[];
   tile: number;
+  tilt: boolean;
   file?: string;
   rank?: string;
   marks: BoardMarks;
   links: Link[];
   onPress: (square: string) => void;
   onLongPress: (square: string) => void;
-}> = ({ square, stones, tile, file, rank, marks, links, onPress, onLongPress }) => {
+}> = ({ square, stones, tile, tilt, file, rank, marks, links, onPress, onLongPress }) => {
   const top = stones[stones.length - 1];
   const under = stones.slice(0, -1).slice(-UNDER_SHOWN);
   const target = marks.targets.includes(square);
@@ -112,6 +130,7 @@ const Square: React.FC<{
       style={({ pressed }) => [
         styles.tile,
         { width: tile, height: tile },
+        tilt && styles.tileTilted,
         pressed && styles.pressed,
       ]}
     >
@@ -143,7 +162,7 @@ const Square: React.FC<{
       {rank ? <Text style={[styles.coord, styles.rank]}>{rank}</Text> : null}
       {file ? <Text style={[styles.coord, styles.file]}>{file}</Text> : null}
 
-      {under.length ? (
+      {under.length && !tilt ? (
         <View style={[styles.under, { left: tile * 0.06, bottom: tile * 0.08 }]}>
           {under.map((s, i) => (
             <View
@@ -156,7 +175,7 @@ const Square: React.FC<{
 
       {top ? (
         <Settle key={`${stones.length}${top.player}${top.type}`}>
-          <Stone player={top.player} type={top.type} size={tile * 0.6} />
+          {tilt ? <Pile stones={stones} tile={tile} /> : <Stone player={top.player} type={top.type} size={tile * PILE_FACE} />}
         </Settle>
       ) : threat.length ? (
         <View style={styles.threats}>
@@ -225,6 +244,7 @@ export const Board: React.FC<Props> = ({ board, width, tilt, marks, onPress, onL
           square={sq}
           stones={board.squares[sq] ?? []}
           tile={tile}
+          tilt={tilt}
           file={y === 0 ? sq[0] : undefined}
           rank={x === 0 ? String(y + 1) : undefined}
           marks={marks}
@@ -275,6 +295,8 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     overflow: 'hidden',
   },
+  tileTilted: { overflow: 'visible' },
+  piled: { position: 'absolute', left: 0, right: 0, alignItems: 'center', justifyContent: 'center' },
   pressed: { opacity: 0.85 },
   last: { backgroundColor: color.lastMove },
   origin: { backgroundColor: color.accentSoft },
