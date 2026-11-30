@@ -1,3 +1,11 @@
+## [1.3.1](https://github.com/icco/gotak-mobile/compare/v1.3.0...v1.3.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* **board:** draw stacks as raised piles on the 3d board ([#104](https://github.com/icco/gotak-mobile/issues/104)) ([ca6418d](https://github.com/icco/gotak-mobile/commit/ca6418dbdddda30c4156b2c27c2801963056f369))
+* **game:** explain stacking when an occupied square is tapped ([#103](https://github.com/icco/gotak-mobile/issues/103)) ([81b6a4f](https://github.com/icco/gotak-mobile/commit/81b6a4fb398c0ff0bb6264a3bbcfc4bc56bae60f))
+
 # [1.3.0](https://github.com/icco/gotak-mobile/compare/v1.2.0...v1.3.0) (2026-11-29)
 
 
