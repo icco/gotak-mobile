@@ -13,24 +13,24 @@
   },
   "dependencies": {
     "@expo/vector-icons": "^15.1.1",
-    "@react-navigation/native": "^7.5.3",
-    "@react-navigation/stack": "^7.12.3",
-    "axios": "^1.22.0",
-    "expo": "^58.1.0",
-    "expo-secure-store": "~58.0.3",
-    "expo-status-bar": "~58.0.5",
+    "@react-navigation/native": "^7.5.5",
+    "@react-navigation/stack": "^7.13.0",
+    "axios": "^1.23.0",
+    "expo": "^58.1.5",
+    "expo-secure-store": "~58.0.4",
+    "expo-status-bar": "~58.0.6",
     "react": "19.3.0",
-    "react-native": "0.88.1",
+    "react-native": "0.88.2",
     "react-native-gesture-handler": "~3.3.0",
     "react-native-safe-area-context": "~5.11.1",
-    "react-native-screens": "~4.30.1",
+    "react-native-screens": "~4.31.0",
     "react-native-svg": "15.16.0"
   },
   "devDependencies": {
-    "@babel/core": "^8.1.8",
+    "@babel/core": "^8.1.9",
     "@types/jest": "^30.0.0",
     "@types/node": "^26.6.12",
-    "@types/react": "~19.3.3",
+    "@types/react": "~19.3.4",
     "eslint": "^10.17.0",
     "eslint-config-expo": "~58.0.4",
     "jest": "^30.5.2",
@@ -41,5 +41,5 @@
     "node": ">=26 <27"
   },
   "private": true,
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.31.0+sha512.90cdfee8c65ef9820815252693b0ca14d16bb15283fb5729d82b37dc33c46f69a0dc2539c0cca8a7f737a5a1e20a351d630611ce0809504f824daa7e36f4b9d0"
 }
