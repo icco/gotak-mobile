@@ -1,3 +1,10 @@
+## [1.3.6](https://github.com/icco/gotak-mobile/compare/v1.3.5...v1.3.6) (2026-12-27)
+
+
+### Bug Fixes
+
+* **deps:** return @babel/core to 7 for expo sdk 58 ([#111](https://github.com/icco/gotak-mobile/issues/111)) ([71419cc](https://github.com/icco/gotak-mobile/commit/71419ccd327134f6a39d52e92e6c11aed918c4f6)), closes [#83](https://github.com/icco/gotak-mobile/issues/83)
+
 ## [1.3.5](https://github.com/icco/gotak-mobile/compare/v1.3.4...v1.3.5) (2026-12-26)
 
 ## [1.3.4](https://github.com/icco/gotak-mobile/compare/v1.3.3...v1.3.4) (2026-12-20)
