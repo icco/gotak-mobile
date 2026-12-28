@@ -1,3 +1,10 @@
+## [1.3.7](https://github.com/icco/gotak-mobile/compare/v1.3.6...v1.3.7) (2026-12-28)
+
+### Bug Fixes
+
+* **ci:** cut a major release for untyped breaking commits ([#113](https://github.com/icco/gotak-mobile/issues/113)) ([a23209f](https://github.com/icco/gotak-mobile/commit/a23209ff10f4e06dbeef1a5fd3b4203fe7aeae5b))
+* **ci:** list every commit type in release notes ([#112](https://github.com/icco/gotak-mobile/issues/112)) ([5bbd2dd](https://github.com/icco/gotak-mobile/commit/5bbd2dd6de89ecd191f3660da75f1a6a759abe52))
+
 ## [1.3.6](https://github.com/icco/gotak-mobile/compare/v1.3.5...v1.3.6) (2026-12-27)
 
 
