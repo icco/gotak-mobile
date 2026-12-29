@@ -2,7 +2,7 @@
   "expo": {
     "name": "Gotak",
     "slug": "gotak-mobile",
-    "version": "1.3.7",
+    "version": "1.3.8",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -23,7 +23,7 @@
         "monochromeImage": "./assets/android-icon/monochrome.png"
       },
       "package": "com.timeclimbers.gotak",
-      "versionCode": 1003007,
+      "versionCode": 1003008,
       "intentFilters": [
         {
           "action": "VIEW",

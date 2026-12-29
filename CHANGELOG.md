@@ -1,3 +1,9 @@
+## [1.3.8](https://github.com/icco/gotak-mobile/compare/v1.3.7...v1.3.8) (2026-12-29)
+
+### Miscellaneous Chores
+
+* **deps:** bump node-forge from 1.4.5 to 1.5.0 ([#114](https://github.com/icco/gotak-mobile/issues/114)) ([a2fe930](https://github.com/icco/gotak-mobile/commit/a2fe9307b09ef47b5b2318075d5b777cc400968b)), closes [PKCS#12](https://github.com/icco/PKCS/issues/12)
+
 ## [1.3.7](https://github.com/icco/gotak-mobile/compare/v1.3.6...v1.3.7) (2026-12-28)
 
 ### Bug Fixes
